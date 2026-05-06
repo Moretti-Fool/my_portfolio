@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sanchit Gupta - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="static/style.css">
     <link rel="apple-touch-icon" sizes="180x180" href="static/images/android-chrome-192x192.png">
@@ -15,7 +18,7 @@
     <header>
         <div class="header-content">
             <h1>Sanchit Gupta</h1>
-            <p>Software Developer</p>
+            <p>Building scalable, data-driven financial systems and robust backend architectures.</p>
             
             <div class="social-links">
                 <a href="https://github.com/Moretti-Fool" target="_blank" rel="noopener noreferrer">
@@ -72,18 +75,75 @@
             <div class="professional-summary">
                 <div class="core-skills">
                     <h3><i class="fas fa-tools"></i> Technical Toolkit</h3>
-                    <div class="skill-badges">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>PostgreSQL</span>
-                        <span>Redis</span>
-                        <span>Docker</span>
-                        <span>CI/CD</span>
-                        <span>REST APIs</span>
-                        <span>Microservices</span>
+                    <div class="expertise-grid">
+                        <div class="expertise-pillar">
+                            <h4>Backend & Architecture</h4>
+                            <div class="skill-badges">
+                                <span>Python</span>
+                                <span>FastAPI</span>
+                                <span>Node.js</span>
+                                <span>TypeScript</span>
+                                <span>REST APIs</span>
+                                <span>Microservices</span>
+                            </div>
+                        </div>
+                        <div class="expertise-pillar">
+                            <h4>Data Engineering</h4>
+                            <div class="skill-badges">
+                                <span>PostgreSQL</span>
+                                <span>Clickhouse</span>
+                                <span>Airbyte</span>
+                                <span>Cube.js</span>
+                                <span>Redis</span>
+                            </div>
+                        </div>
+                        <div class="expertise-pillar">
+                            <h4>Cloud & DevOps</h4>
+                            <div class="skill-badges">
+                                <span>Azure</span>
+                                <span>Docker</span>
+                                <span>CI/CD</span>
+                                <span>GitHub Actions</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Work Experience</h2>
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>Software Engineer</h3>
+                <div class="company-info">
+                    <span class="company">Worthy Advisors (Fintech Startup)</span>
+                    <span class="date">October 2025 – Present</span>
+                </div>
+            </div>
+            <ul class="experience-details">
+                <li><strong>Full-Stack Product Ownership:</strong> Spearheading the end-to-end development of a comprehensive fintech platform from the ground up, architecting scalable backend systems and intuitive frontend interfaces.</li>
+                <li><strong>Advanced Data Orchestration:</strong> Engineered a high-performance analytical ecosystem by deploying and configuring <strong>Airbyte</strong> for ETL, <strong>Clickhouse</strong> for OLAP storage, and <strong>Cube.js</strong> for the semantic modeling layer.</li>
+                <li><strong>Systems Integration:</strong> Integrated complex third-party financial APIs and developed core business logic for secure, real-time transaction processing and data reconciliation.</li>
+                <li><strong>Cloud Infrastructure & DevOps:</strong> Orchestrating containerized deployments and CI/CD workflows on <strong>Azure</strong>, ensuring high availability, security compliance, and optimal system performance.</li>
+                <li><strong>Strategic Collaboration:</strong> Facilitating technical requirement gathering through direct client engagements, translating business objectives into robust architectural blueprints.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-header">
+                <h3>SDE Intern</h3>
+                <div class="company-info">
+                    <span class="company">Vite Knowledge</span>
+                </div>
+            </div>
+            <ul class="experience-details">
+                <li><strong>Product Lifecycle Management:</strong> Successfully delivered three internal-use products from ideation to deployment, focusing on optimizing organizational workflows and data management.</li>
+                <li><strong>Backend Architecture:</strong> Developed modular RESTful APIs and optimized core business logic, prioritizing code maintainability and system scalability.</li>
+                <li><strong>Technical Documentation:</strong> Authored and maintained comprehensive project artifacts, including Software Requirement Specifications (SRS) and Business Requirement Documents (BRD), ensuring alignment between technical and business teams.</li>
+                <li><strong>Agile Execution:</strong> Collaborated within a cross-functional team under Agile methodologies to iterate rapidly on internal tools and feature requests.</li>
+            </ul>
         </div>
     </section>
 
@@ -91,7 +151,7 @@
         <h2>Education</h2>
         <div class="education-item">
             <h3>Guru Gobind Singh Indraprastha University, Delhi</h3>
-            <p class="date">2021 – Present</p>
+            <p class="date">2021 – 2025</p>
             <p>B.Tech in Electronics and Communications Engineering<br>CGPA: 8.228 (Ongoing)</p>
         </div>
         <div class="education-item">
@@ -107,6 +167,14 @@
             <div class="project-card">
                 <h3>Resource Garbage Management System</h3>
                 <p>Python, FastAPI, PostgreSQL, Redis, Docker, Celery, Railway</p>
+                <div class="project-case-study">
+                    <div class="case-study-item">
+                        <strong>The Challenge:</strong> Managing ephemeral file storage with precise expiration and automated cleanup without impacting API performance.
+                    </div>
+                    <div class="case-study-item">
+                        <strong>The Architecture:</strong> Leveraged <strong>Redis</strong> for high-speed metadata tracking and <strong>Celery</strong> workers for asynchronous background processing and cleanup tasks.
+                    </div>
+                </div>
                 <div class="project-links">
                     <a href="https://garbageresourcemanager-production-f3ff.up.railway.app/" class="project-link railway-link" target="_blank">
                         <i class="fas fa-external-link-alt"></i>
@@ -118,13 +186,20 @@
                     <li>Redis tracking for resource metadata and notification scheduling</li>
                     <li>Implemented JWT auth with RABC</li>
                     <li>Automated migrations via Alembic; containerized with Docker</li>
-                    <li>Deployed on Railway</li>
                 </ul>
             </div>
 
             <div class="project-card">
                 <h3>Multi-Tenant SaaS Platform</h3>
                 <p>Python, FastAPI, PostgreSQL, Docker, Render, Google OAuth2</p>
+                <div class="project-case-study">
+                    <div class="case-study-item">
+                        <strong>The Challenge:</strong> Creating a secure, isolated environment for multiple clients within a single application instance.
+                    </div>
+                    <div class="case-study-item">
+                        <strong>The Architecture:</strong> Implemented <strong>PostgreSQL schemas</strong> for physical data isolation and dynamic middleware for tenant-aware request routing.
+                    </div>
+                </div>
                 <div class="project-links">
                     <a href="https://multi-tenant-saas-api.onrender.com/" class="project-link render-link" target="_blank">
                         <i class="fas fa-external-link-alt"></i>
@@ -142,6 +217,14 @@
             <div class="project-card">
                 <h3>Social Media API</h3>
                 <p>Python, FastAPI, PostgreSQL, Docker, GitHub Actions</p>
+                <div class="project-case-study">
+                    <div class="case-study-item">
+                        <strong>The Challenge:</strong> Building a scalable, testable social networking backend with high code quality and automated delivery.
+                    </div>
+                    <div class="case-study-item">
+                        <strong>The Architecture:</strong> Developed a modular REST API with comprehensive unit testing (40+ cases) and a fully automated CI/CD pipeline.
+                    </div>
+                </div>
                 <div class="project-links">
                     <a href="https://social-api-yypr.onrender.com/" class="project-link render-link" target="_blank">
                         <i class="fas fa-external-link-alt"></i>
