@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrections: Sanchit Gupta</title><meta name="description" content="Claims Sanchit Gupta later took back or narrowed in his own research, with dates.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FAF8F3'/%3E%3Ccircle cx='11' cy='16' r='5' fill='none' stroke='%231F4E8C' stroke-width='2.2'/%3E%3Ccircle cx='22' cy='16' r='5' fill='%23B3261E'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap tb"><a class="name" href="index.html">Sanchit Gupta</a>
+<nav aria-label="Sections"><ul><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#research">Research</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav></div></header>
+<main id="main"><section class="wrap">
+<p class="back"><a href="index.html#corrections">Back to the main page</a></p>
+<h1 class="h1s">Logged corrections</h1>
+<p class="intro">I log a correction whenever a claim I wrote in one of my repos turns out wrong or broader than the evidence, so this is a record of claims being checked, not a count of everything I tested. These are 15 of them, oldest first. Each is recorded in its repo, in an addendum, a results note or a commit, and the original run stays there. Where the old claim is still visible on a default branch, the entry says so.</p>
+<ol class="corr"><li><span class="cd">2 Jul 2026 · experiment-04</span><p class="was"><s>The benchmark scores were valid.</s></p><p class="now">It was evaluating on training data. Logged in the results checklist.</p></li>
+<li><span class="cd">4 Jul 2026 · experiment-04</span><p class="was"><s>Test-time learning gave +0.3 bits per character on held-out Python.</s></p><p class="now">The on and off runs used different random evaluation segments. Paired, the effect is null. Retracted in the README.</p></li>
+<li><span class="cd">4 Jul 2026 · experiment-04</span><p class="was"><s>Consolidation replay nearly removes forgetting.</s></p><p class="now">No effect on forgetting at any setting; marked falsified in the results checklist. The README on the master branch still has the old line.</p></li>
+<li><span class="cd">10 Jul 2026 · experiment-06</span><p class="was"><s>MINT would adapt at least 2× faster.</s></p><p class="now">1.7×. Logged as a no-go, not relabeled.</p></li>
+<li><span class="cd">13 Nov 2026 · nsh-terminal</span><p class="was"><s>The shell verifies commands before running them.</s></p><p class="now">The gate flagged 2 of 20 destructive commands. Claim dropped and policy inverted, on a branch not merged yet; the README on main still has the old claim.</p></li>
+<li><span class="cd">15 Nov 2026 · curta-snn</span><p class="was"><s>Task T3 was genuinely solved, and the cost was as predicted.</s></p><p class="now">Only one passing T3 answer is clean, and the code uses 22 ticks, so the cost prediction was wrong.</p></li>
+<li><span class="cd">15 Nov 2026 · reflex-snn</span><p class="was"><s>A written circuit can compete with a trained one, including on a dataset it didn’t make (the study’s question).</s></p><p class="now">The main registered prediction (P1) covered only the agent’s own generator, where it held, and the shift prediction (P4) failed there; the AI critique I asked for called that win uninformative. On FlyLoom-v1 the unchanged circuit scored 0.529, and a network trained on 16 trials tied the rewrite.</p></li>
+<li><span class="cd">17 Nov 2026 · wsp-lab</span><p class="was"><s>One experiment&#x27;s circuits are proven exact, with 100% of mutants rejected.</s></p><p class="now">An AI audit I asked for (Claude) found the claim unsupported: the checks ran 1 to 5 hand-picked inputs, with no reference model. 3 critical and 9 high issues, each with a fix commit.</p></li>
+<li><span class="cd">19 Nov 2026 · glyph-creature</span><p class="was"><s>The pre-registered design is safe.</s></p><p class="now">It failed one property, with a 2-tick counterexample. Fixed once; the failing check is kept.</p></li>
+<li><span class="cd">24 Nov 2026 · wsp-lab</span><p class="was"><s>The retina model wins the frequency sweep.</s></p><p class="now">Mostly a fading envelope. No solid claim yet.</p></li>
+<li><span class="cd">26 Nov 2026 · Glass Mind</span><p class="was"><s>A hand-wired input circuit slows learning 3×.</s></p><p class="now">A confound. With the control it speeds learning up 1.6×.</p></li>
+<li><span class="cd">27 Nov 2026 · Glass Mind</span><p class="was"><s>GPT-2 knows when it doesn&#x27;t know.</s></p><p class="now">Narrowed: its induction head knows it found no match, and the graft breaks ordinary text.</p></li>
+<li><span class="cd">1 Dec 2026 · creature (ZOO2)</span><p class="was"><s>Building from a catalogue of neuron models (646 rows, 214 distinct models) could give a new mechanism.</s></p><p class="now"><q>Nothing new was discovered.</q> One design turned out to be Wolff's SNPR (1982), and another apparent advantage was an artefact.</p></li>
+<li><span class="cd">4 Dec 2026 · small-data-mind</span><p class="was"><s>Parts of the system are new.</s></p><p class="now"><q>Earlier I called parts of it new after partial reading. That was wrong.</q></p></li>
+<li><span class="cd">11 Dec 2026 · tiny-reasoner</span><p class="was"><s>The pointer hurts board description.</s></p><p class="now">The gap came from random initialisation. Retracted.</p></li></ol>
+</section></main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Write to me</h2>
+<p class="close">I'm happy to walk through any project here, or give you read access to a private repo.</p>
+<ul class="contact"><li><span>Email</span><a href="mailto:sanchitgupta534@gmail.com">sanchitgupta534@gmail.com</a></li>
+<li><span>GitHub</span><a href="https://github.com/Moretti-Fool">github.com/Moretti-Fool</a></li>
+<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sanchitg534">linkedin.com/in/sanchitg534</a></li>
+<li><span>Based in</span>Bangalore, India</li></ul>
+<p class="fine">Outside work I read fantasy and mystery novels, play games with friends and listen to instrumental music.</p>
+</div></footer>
+</body></html>
